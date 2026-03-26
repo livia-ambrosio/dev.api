@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    background-color: #f5f5f5;
+}
+
+/* Faixa vermelha lateral */
+.sidebar {
+    width: 60px;
+    background-color: #da251c; /* Vermelho padrão SENAI */
+    height: 100%;
+}
+
+/* Conteúdo Principal */
+.container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    position: relative;
+}
+
+/* Topo com Robô e Título */
+.logo-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.robot-icon {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #333;
+    letter-spacing: 2px;
+}
+
+/* Área de Busca */
+.search-wrapper {
+    width: 60%;
+    max-width: 800px;
+    position: relative;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.mic-btn {
+    background-color: #da251c;
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+}
+
+/* Ícone de chat flutuante */
+.chat-bubble {
+    position: absolute;
+    right: 0;
+    bottom: -60px;
+    background-color: #007bbd;
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 0.8rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Rodapé */
+.footer {
+    position: absolute;
+    bottom: 40px;
+}
+
+.senai-logo {
+   
+    color: white;
+    font-weight: bold;
+    padding: 5px 15px;
+    font-style: italic;
+    font-size: 1.2rem;
+}
